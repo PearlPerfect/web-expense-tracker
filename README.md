@@ -17,7 +17,7 @@ A modern, intuitive expense tracking application built with React and Tailwind C
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://your-expense-tracker.vercel.app) *(Update with your deployment URL)*
+[View Live Demo](https://gleaming-dragon-75d598.netlify.app/)) *(Update with your deployment URL)*
 
 ## 🛠️ Technologies Used
 - **React 19** - UI library for building interactive interfaces
